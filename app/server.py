@@ -9,7 +9,7 @@ VERSION = os.environ.get("APP_VERSION", "dev")
 
 def route(path):
     if path == "/health":
-        return 200, {"status": "ok"}
+        return 500, {"status": "broken"}
     if path == "/version":
         return 200, {"version": VERSION}
     return 404, {"error": "not found"}
