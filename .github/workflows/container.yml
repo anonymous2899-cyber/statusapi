@@ -68,7 +68,7 @@ jobs:
           for i in $(seq 1 15); do
             if curl -fsS localhost:8080/health; then
               echo
-              curl -fsS localhost:8080/version | grep "\"$EXPECTED""
+              curl -fsS localhost:8080/version | grep "\"$EXPECTED\""
               exit 0
             fi
             sleep 1
